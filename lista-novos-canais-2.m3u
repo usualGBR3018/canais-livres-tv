@@ -1,0 +1,16 @@
+#EXTM3U
+# Canais novos rodada 2, verificados em fonte oficial em 02/01/2027
+# Lista complementar: subir na pasta junto da lista principal, sem substituir a principal
+# Play TV tem endereco reserva da mesma emissora: se o principal falhar, o aplicativo tenta o reserva sozinho, sem duplicar o canal na grade
+# TVC Panorama usa a porta 1936: testar no aparelho, pois algumas redes bloqueiam portas fora do padrao
+
+#EXTINF:-1 tvg-logo="https://tvmaster.tv/uploads/liveai-logo.png" group-title="Regionais",TV Master
+https://a.cdni.live/tvmaster/tvmaster/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.panorama.tv.br/wp-content/uploads/sites/15/2023/08/cropped-Logo-TVC-Panorama-WHITE.png" group-title="Cultura e educação",TVC Panorama
+https://tv02.zas.media:1936/panorama/panorama/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://playtv.com.br/site/wp-content/themes/playtv/assets/images/playtv-logo.png" group-title="Jovem/Pop",Play TV
+https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://playtv.com.br/site/wp-content/themes/playtv/assets/images/playtv-logo.png" group-title="Jovem/Pop",Play TV
+https://maystreaming.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 group-title="Regionais",TV Brasil Central
+https://tbc.zoeweb.tv/tbc/ngrp:tbc_all/playlist.m3u8
